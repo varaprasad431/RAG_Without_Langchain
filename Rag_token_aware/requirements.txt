@@ -1,0 +1,5 @@
+# Add project dependencies here
+sentence-transformers
+faiss-cpu
+numpy
+tiktoken

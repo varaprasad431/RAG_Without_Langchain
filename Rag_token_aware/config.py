@@ -1,0 +1,6 @@
+# Configuration variables
+MAX_CONTEXT_TOKENS = 800
+CHUNK_SIZE = 300
+CHUNK_OVERLAP = 50
+TOP_K = 5
+FINAL_K = 3
